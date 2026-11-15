@@ -107,17 +107,17 @@ order: 2
 
 <div class="reading-mode-container">
   <div class="reading-mode-header">
-    <i class="fas fa-sliders-h"></i> <strong>Escolha como deseja explorar este projeto:</strong>
+    <i class="fas fa-sliders-h"></i> <strong>Escolha o modo de leitura:</strong>
   </div>
   <div class="reading-mode-buttons">
     <button class="mode-btn active" id="btn-all" onclick="setReadingMode('all')">
-       Visão Completa
+      Visão Completa
     </button>
     <button class="mode-btn" id="btn-rh" onclick="setReadingMode('rh')">
-       Linguagem Simples (Problema, Impacto e Decisões)
+      Visão Executiva & RH (Problema, Impacto e Decisões)
     </button>
     <button class="mode-btn" id="btn-tech" onclick="setReadingMode('tech')">
-       Visão Técnica (Código, Dados e Trade-offs)
+      Visão Técnica & Engenharia (Código, Dados e Trade-offs)
     </button>
   </div>
 </div>
@@ -138,24 +138,24 @@ order: 2
 > **Dashboard analítico interativo de alta performance** desenvolvido para exploração, saneamento e visualização dos microdados epidemiológicos da pandemia de COVID-19 no Estado do Espírito Santo.
 
 <div class="perspective-card card-rh view-rh">
-  <div class="card-title"> O Ponto de Vista do Gestor & RH (Em Termos Simples)</div>
+  <div class="card-title">Visão de Negócio & RH (Em Termos Simples)</div>
   <p><strong>Imagine o cenário:</strong> No pico de uma crise sanitária, diretores de hospitais e secretários de saúde precisam decidir com urgência: <em>onde faltará leito de UTI amanhã? Quais comorbidades têm maior risco de morte para priorizar medicamentos escassos? Quais cidades precisam de reforço imediato?</em></p>
   <p>Os dados governamentais existiam, mas estavam "trancados" em planilhas gigantescas de mais de 10 gigabytes que travavam computadores comuns. Este projeto transformou esses dados brutos em uma <strong>ferramenta de apoio à decisão rápida na palma da mão</strong>, permitindo que qualquer tomador de decisão filtre cidades, faixas etárias e riscos em segundos sem precisar entender de programação.</p>
 </div>
 
 <div class="perspective-card card-tech view-tech">
-  <div class="card-title"> O Ponto de Vista da Engenharia (Arquitetura & Rigor)</div>
+  <div class="card-title">Visão Técnica de Engenharia (Arquitetura & Rigor)</div>
   <p>O desafio técnico central foi construir uma aplicação analítica interativa no <strong>Streamlit Cloud</strong> (ambiente com limitação de ~1GB de memória RAM) sobre um dataset bruto em CSV com <strong>mais de 10GB de dados nominais</strong>. A aplicação implementa um pipeline de extração e tratamento offline desacoplado, armazenamento colunar com compressão Snappy em <strong>Apache Parquet</strong>, redução de tipos primitivos (<em>downcasting</em>) e cálculo de métricas epidemiológicas imunes ao viés de atraso de notificação (<em>reporting lag</em>).</p>
 </div>
 
 ---
 
-##  O Desafio de Dados: De 10GB Inviáveis para Megabytes Instantâneos
+## O Desafio de Dados: De 10GB Inviáveis para Megabytes Instantâneos
 
 A base oficial de **microdados da COVID-19** disponibilizada pelo Governo do ES reunia milhões de linhas com detalhes de sintomas, testes, histórico médico e evolução dos pacientes.
 
 <div class="perspective-card card-rh view-rh">
-  <div class="card-title">Como o problema foi resolvido sem gastar orçamento</div>
+  <div class="card-title">Visão Executiva: Como o problema foi resolvido sem gastar orçamento</div>
   <p>Um arquivo de 10GB não pode ser enviado para o GitHub (que limita arquivos a 100MB) nem roda em servidores gratuitos de nuvem. A alternativa comum seria pagar caro por um banco de dados em nuvem. Em vez de aumentar custos de infraestrutura, apliquei uma técnica inteligente de "compactação seletiva": limpei repetições desnecessárias e converti o formato do arquivo. O resultado? <strong>O arquivo de 10GB encolheu para poucos megabytes</strong>, abrindo instantaneamente no navegador com custo de servidor igual a zero.</p>
 </div>
 
