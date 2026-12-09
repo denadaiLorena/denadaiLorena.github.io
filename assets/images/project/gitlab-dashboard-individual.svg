@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" width="1200" height="660" role="img" aria-label="Mockup do Dashboard Individual com dados sintéticos">
+  <defs>
+    <linearGradient id="indBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#eef2ff"/>
+    </linearGradient>
+    <filter id="sh2" x="-4%" y="-4%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="660" rx="16" fill="url(#indBg)"/>
+
+  <!-- Header -->
+  <rect x="28" y="24" width="1144" height="64" rx="12" fill="#ffffff" stroke="#e2e8f0" filter="url(#sh2)"/>
+  <text x="52" y="52" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="18" font-weight="700" fill="#1e293b">Dashboard Analítico Individual — Projeto Portal Alpha</text>
+  <text x="52" y="72" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12" fill="#64748b">10 indicadores em 2 blocos · Glossário interativo · Filtros locais · Dados sintéticos</text>
+  <rect x="934" y="40" width="110" height="30" rx="8" fill="#f3e8ff" stroke="#c084fc"/>
+  <text x="989" y="60" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12" font-weight="600" fill="#7e22ce">Glossário</text>
+  <rect x="1054" y="40" width="98" height="30" rx="8" fill="#1e293b"/>
+  <text x="1103" y="60" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12" font-weight="600" fill="#ffffff">Exportar PDF</text>
+
+  <!-- Top Left: Backlog Accumulation -->
+  <g filter="url(#sh2)" font-family="Segoe UI, Inter, Arial, sans-serif">
+    <rect x="28" y="108" width="560" height="254" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+    <text x="52" y="140" font-size="15" font-weight="700" fill="#1e293b">Taxa de Acúmulo (Abertas vs. Concluídas)</text>
+    <text x="52" y="159" font-size="11.5" fill="#64748b">Bloco 1 · Análise Temporal e Volume</text>
+    <g stroke="#e2e8f0" stroke-dasharray="3 3">
+      <line x1="52" y1="196" x2="562" y2="196"/><line x1="52" y1="244" x2="562" y2="244"/>
+      <line x1="52" y1="292" x2="562" y2="292"/><line x1="52" y1="330" x2="562" y2="330"/>
+    </g>
+    <!-- Stacked/grouped bars -->
+    <g>
+      <rect x="78" y="240" width="22" height="90" rx="4" fill="#a855f7"/><rect x="104" y="262" width="22" height="68" rx="4" fill="#22c55e"/>
+      <rect x="158" y="216" width="22" height="114" rx="4" fill="#a855f7"/><rect x="184" y="232" width="22" height="98" rx="4" fill="#22c55e"/>
+      <rect x="238" y="232" width="22" height="98" rx="4" fill="#a855f7"/><rect x="264" y="218" width="22" height="112" rx="4" fill="#22c55e"/>
+      <rect x="318" y="206" width="22" height="124" rx="4" fill="#a855f7"/><rect x="344" y="220" width="22" height="110" rx="4" fill="#22c55e"/>
+      <rect x="398" y="226" width="22" height="104" rx="4" fill="#a855f7"/><rect x="424" y="200" width="22" height="130" rx="4" fill="#22c55e"/>
+      <rect x="478" y="212" width="22" height="118" rx="4" fill="#a855f7"/><rect x="504" y="192" width="22" height="138" rx="4" fill="#22c55e"/>
+    </g>
+    <g font-size="11" fill="#64748b" text-anchor="middle">
+      <text x="102" y="348">Abr</text><text x="182" y="348">Mai</text><text x="262" y="348">Jun</text>
+      <text x="342" y="348">Jul</text><text x="422" y="348">Ago</text><text x="502" y="348">Set</text>
+    </g>
+  </g>
+
+  <!-- Top Right: Idle Scatter (ECharts) -->
+  <g filter="url(#sh2)" font-family="Segoe UI, Inter, Arial, sans-serif">
+    <rect x="612" y="108" width="560" height="254" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+    <text x="636" y="140" font-size="15" font-weight="700" fill="#1e293b">Dispersão de Ociosidade (ECharts Scatter)</text>
+    <text x="636" y="159" font-size="11.5" fill="#64748b">Dias sem atualização vs. idade da demanda (com zoom)</text>
+    <g stroke="#e2e8f0" stroke-dasharray="3 3">
+      <line x1="642" y1="196" x2="1144" y2="196"/><line x1="642" y1="244" x2="1144" y2="244"/>
+      <line x1="642" y1="292" x2="1144" y2="292"/><line x1="642" y1="330" x2="1144" y2="330"/>
+    </g>
+    <!-- Threshold line -->
+    <line x1="642" y1="224" x2="1144" y2="224" stroke="#ef4444" stroke-width="1.5" stroke-dasharray="6 4"/>
+    <text x="1140" y="218" text-anchor="end" font-size="10.5" font-weight="600" fill="#dc2626">Limiar de risco (21d)</text>
+    <!-- Scatter points -->
+    <g opacity="0.85">
+      <circle cx="690" cy="310" r="6" fill="#38bdf8"/><circle cx="725" cy="296" r="5" fill="#38bdf8"/>
+      <circle cx="760" cy="285" r="7" fill="#a855f7"/><circle cx="798" cy="302" r="5" fill="#38bdf8"/>
+      <circle cx="840" cy="264" r="6" fill="#a855f7"/><circle cx="882" cy="278" r="6" fill="#38bdf8"/>
+      <circle cx="918" cy="242" r="7" fill="#f59e0b"/><circle cx="964" cy="252" r="6" fill="#f59e0b"/>
+      <circle cx="1012" cy="204" r="8" fill="#ef4444"/><circle cx="1062" cy="192" r="7" fill="#ef4444"/>
+      <circle cx="1104" cy="212" r="6" fill="#ef4444"/><circle cx="945" cy="288" r="5" fill="#a855f7"/>
+    </g>
+  </g>
+
+  <!-- Bottom Left: Kanban Dwell Time -->
+  <g filter="url(#sh2)" font-family="Segoe UI, Inter, Arial, sans-serif">
+    <rect x="28" y="382" width="660" height="250" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+    <text x="52" y="414" font-size="15" font-weight="700" fill="#1e293b">Tempo Médio por Etapa Kanban</text>
+    <text x="52" y="433" font-size="11.5" fill="#64748b">Bloco 2 · Atuação e Produtividade (inclui fallback para demandas sem etiquetas)</text>
+
+    <text x="52" y="474" font-size="13" fill="#334155">Triagem / Backlog</text>
+    <rect x="210" y="460" width="165" height="18" rx="6" fill="#94a3b8"/>
+    <text x="386" y="474" font-size="12" font-weight="700" fill="#475569">3,4 dias</text>
+
+    <text x="52" y="512" font-size="13" fill="#334155">Em Desenvolvimento</text>
+    <rect x="210" y="498" width="245" height="18" rx="6" fill="#8842b0"/>
+    <text x="466" y="512" font-size="12" font-weight="700" fill="#7e22ce">5,2 dias</text>
+
+    <text x="52" y="550" font-size="13" fill="#334155">Revisão / Homologação</text>
+    <rect x="210" y="536" width="335" height="18" rx="6" fill="#f59e0b"/>
+    <text x="556" y="550" font-size="12" font-weight="700" fill="#b45309">7,1 dias (gargalo)</text>
+
+    <text x="52" y="588" font-size="13" fill="#334155">Demandas sem Etiquetas</text>
+    <rect x="210" y="574" width="110" height="18" rx="6" fill="#0284c7"/>
+    <text x="330" y="588" font-size="12" font-weight="700" fill="#0369a1">2,1 dias</text>
+  </g>
+
+  <!-- Bottom Right: Insights Automáticos -->
+  <g filter="url(#sh2)" font-family="Segoe UI, Inter, Arial, sans-serif">
+    <rect x="708" y="382" width="464" height="250" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+    <text x="732" y="414" font-size="15" font-weight="700" fill="#1e293b">Insights Automáticos do Painel</text>
+    <text x="732" y="433" font-size="11.5" fill="#64748b">Diagnóstico contextual gerado dinamicamente</text>
+
+    <rect x="732" y="452" width="416" height="48" rx="8" fill="#faf5ff" stroke="#d8b4fe"/>
+    <text x="748" y="472" font-size="12" font-weight="700" fill="#6b21a8">Gargalo em Homologação</text>
+    <text x="748" y="490" font-size="11.5" fill="#4c1d95">Etapa concentra 44% do tempo total de ciclo das issues.</text>
+
+    <rect x="732" y="510" width="416" height="48" rx="8" fill="#ecfdf5" stroke="#86efac"/>
+    <text x="748" y="530" font-size="12" font-weight="700" fill="#166534">Ritmo de Vazão Saudável</text>
+    <text x="748" y="548" font-size="11.5" fill="#14532d">Concluídas superaram abertas nos últimos 2 meses.</text>
+
+    <rect x="732" y="568" width="416" height="48" rx="8" fill="#fef3c7" stroke="#fcd34d"/>
+    <text x="748" y="588" font-size="12" font-weight="700" fill="#92400e">Atenção a Itens Ociosos</text>
+    <text x="748" y="606" font-size="11.5" fill="#78350f">3 demandas ultrapassaram 21 dias sem movimentação.</text>
+  </g>
+</svg>

@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" width="1200" height="660" role="img" aria-label="Mockup do Dashboard Comparativo Multi-Projeto com dados sintéticos">
+  <defs>
+    <linearGradient id="compBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#f1f5f9"/>
+    </linearGradient>
+    <filter id="sh" x="-4%" y="-4%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="660" rx="16" fill="url(#compBg)"/>
+
+  <!-- Header -->
+  <rect x="28" y="24" width="1144" height="62" rx="12" fill="#ffffff" stroke="#e2e8f0" filter="url(#sh)"/>
+  <text x="52" y="52" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="18" font-weight="700" fill="#1e293b">Visão Comparativa Multi-Projeto</text>
+  <text x="52" y="72" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12" fill="#64748b">Modo Comparativo · 3 repositórios fictícios selecionados · Período: 90 dias (dados sintéticos)</text>
+  <rect x="850" y="39" width="96" height="30" rx="15" fill="#f3e8ff" stroke="#c084fc"/>
+  <text x="898" y="59" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12" font-weight="600" fill="#7e22ce">Portal Alpha</text>
+  <rect x="954" y="39" width="96" height="30" rx="15" fill="#e0f2fe" stroke="#38bdf8"/>
+  <text x="1002" y="59" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12" font-weight="600" fill="#0369a1">API Beta</text>
+  <rect x="1058" y="39" width="96" height="30" rx="15" fill="#dcfce7" stroke="#4ade80"/>
+  <text x="1106" y="59" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12" font-weight="600" fill="#15803d">App Gama</text>
+
+  <!-- 4 KPI Cards with proportional breakdown bars -->
+  <g filter="url(#sh)" font-family="Segoe UI, Inter, Arial, sans-serif">
+    <!-- Card 1 -->
+    <rect x="28" y="106" width="271" height="126" rx="12" fill="#ffffff" stroke="#e2e8f0"/>
+    <text x="48" y="134" font-size="12" font-weight="700" fill="#64748b">TOTAL DE DEMANDAS</text>
+    <text x="48" y="176" font-size="34" font-weight="800" fill="#0f172a">940</text>
+    <rect x="48" y="196" width="110" height="8" rx="4" fill="#9333ea"/>
+    <rect x="162" y="196" width="72" height="8" rx="4" fill="#0284c7"/>
+    <rect x="238" y="196" width="42" height="8" rx="4" fill="#16a34a"/>
+    <text x="48" y="220" font-size="11" fill="#64748b">Alpha 48% · Beta 32% · Gama 20%</text>
+
+    <!-- Card 2 -->
+    <rect x="319" y="106" width="271" height="126" rx="12" fill="#ffffff" stroke="#e2e8f0"/>
+    <text x="339" y="134" font-size="12" font-weight="700" fill="#64748b">CONCLUÍDAS NO PERÍODO</text>
+    <text x="339" y="176" font-size="34" font-weight="800" fill="#0f172a">286</text>
+    <rect x="339" y="196" width="98" height="8" rx="4" fill="#9333ea"/>
+    <rect x="441" y="196" width="84" height="8" rx="4" fill="#0284c7"/>
+    <rect x="529" y="196" width="42" height="8" rx="4" fill="#16a34a"/>
+    <text x="339" y="220" font-size="11" fill="#15803d">Taxa média de entrega: 30,4%</text>
+
+    <!-- Card 3 -->
+    <rect x="610" y="106" width="271" height="126" rx="12" fill="#ffffff" stroke="#e2e8f0"/>
+    <text x="630" y="134" font-size="12" font-weight="700" fill="#64748b">LEAD TIME MEDIANO</text>
+    <text x="630" y="176" font-size="34" font-weight="800" fill="#0f172a">5,8 d</text>
+    <rect x="630" y="196" width="232" height="8" rx="4" fill="#e2e8f0"/>
+    <rect x="630" y="196" width="142" height="8" rx="4" fill="#0284c7"/>
+    <text x="630" y="220" font-size="11" fill="#64748b">Alpha 7,1d · Beta 4,6d · Gama 5,4d</text>
+
+    <!-- Card 4 -->
+    <rect x="901" y="106" width="271" height="126" rx="12" fill="#ffffff" stroke="#e2e8f0"/>
+    <text x="921" y="134" font-size="12" font-weight="700" fill="#64748b">DEMANDAS ATIVAS</text>
+    <text x="921" y="176" font-size="34" font-weight="800" fill="#0f172a">138</text>
+    <rect x="921" y="196" width="120" height="8" rx="4" fill="#f59e0b"/>
+    <rect x="1045" y="196" width="108" height="8" rx="4" fill="#e2e8f0"/>
+    <text x="921" y="220" font-size="11" fill="#b45309">14 issues com risco de abandono</text>
+  </g>
+
+  <!-- Left Chart: Weekly Throughput Comparison -->
+  <g filter="url(#sh)" font-family="Segoe UI, Inter, Arial, sans-serif">
+    <rect x="28" y="252" width="710" height="380" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+    <text x="52" y="286" font-size="16" font-weight="700" fill="#1e293b">Vazão Semanal Comparativa (Throughput)</text>
+    <text x="52" y="306" font-size="12" fill="#64748b">Issues concluídas por semana em cada repositório</text>
+
+    <g stroke="#e2e8f0" stroke-width="1" stroke-dasharray="4 4">
+      <line x1="56" y1="350" x2="710" y2="350"/>
+      <line x1="56" y1="415" x2="710" y2="415"/>
+      <line x1="56" y1="480" x2="710" y2="480"/>
+      <line x1="56" y1="545" x2="710" y2="545"/>
+      <line x1="56" y1="590" x2="710" y2="590"/>
+    </g>
+
+    <!-- Multi-line chart -->
+    <polyline points="80,520 180,470 280,440 380,460 480,395 580,375 680,360" fill="none" stroke="#9333ea" stroke-width="3" stroke-linecap="round"/>
+    <polyline points="80,545 180,515 280,490 380,435 480,445 580,410 680,395" fill="none" stroke="#0284c7" stroke-width="3" stroke-linecap="round"/>
+    <polyline points="80,565 180,550 280,535 380,520 480,495 580,485 680,465" fill="none" stroke="#16a34a" stroke-width="3" stroke-linecap="round"/>
+
+    <g fill="#9333ea"><circle cx="80" cy="520" r="4"/><circle cx="180" cy="470" r="4"/><circle cx="280" cy="440" r="4"/><circle cx="380" cy="460" r="4"/><circle cx="480" cy="395" r="4"/><circle cx="580" cy="375" r="4"/><circle cx="680" cy="360" r="4"/></g>
+    <g fill="#0284c7"><circle cx="80" cy="545" r="4"/><circle cx="180" cy="515" r="4"/><circle cx="280" cy="490" r="4"/><circle cx="380" cy="435" r="4"/><circle cx="480" cy="445" r="4"/><circle cx="580" cy="410" r="4"/><circle cx="680" cy="395" r="4"/></g>
+    <g fill="#16a34a"><circle cx="80" cy="565" r="4"/><circle cx="180" cy="550" r="4"/><circle cx="280" cy="535" r="4"/><circle cx="380" cy="520" r="4"/><circle cx="480" cy="495" r="4"/><circle cx="580" cy="485" r="4"/><circle cx="680" cy="465" r="4"/></g>
+
+    <g font-size="11" fill="#64748b" text-anchor="middle">
+      <text x="80" y="612">S1</text><text x="180" y="612">S2</text><text x="280" y="612">S3</text>
+      <text x="380" y="612">S4</text><text x="480" y="612">S5</text><text x="580" y="612">S6</text><text x="680" y="612">S7</text>
+    </g>
+  </g>
+
+  <!-- Right Panel: Volume & Automated Alerts -->
+  <g filter="url(#sh)" font-family="Segoe UI, Inter, Arial, sans-serif">
+    <rect x="758" y="252" width="414" height="200" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+    <text x="782" y="286" font-size="16" font-weight="700" fill="#1e293b">Risco de Abandono por Projeto</text>
+    <text x="782" y="306" font-size="12" fill="#64748b">Issues abertas sem movimentação &gt; 21 dias</text>
+
+    <text x="782" y="346" font-size="13" font-weight="600" fill="#334155">Portal Alpha</text>
+    <rect x="886" y="333" width="210" height="16" rx="6" fill="#f3e8ff"/>
+    <rect x="886" y="333" width="136" height="16" rx="6" fill="#9333ea"/>
+    <text x="1110" y="346" font-size="12" font-weight="700" fill="#7e22ce">8</text>
+
+    <text x="782" y="384" font-size="13" font-weight="600" fill="#334155">API Beta</text>
+    <rect x="886" y="371" width="210" height="16" rx="6" fill="#e0f2fe"/>
+    <rect x="886" y="371" width="76" height="16" rx="6" fill="#0284c7"/>
+    <text x="1110" y="384" font-size="12" font-weight="700" fill="#0369a1">4</text>
+
+    <text x="782" y="422" font-size="13" font-weight="600" fill="#334155">App Gama</text>
+    <rect x="886" y="409" width="210" height="16" rx="6" fill="#dcfce7"/>
+    <rect x="886" y="409" width="42" height="16" rx="6" fill="#16a34a"/>
+    <text x="1110" y="422" font-size="12" font-weight="700" fill="#15803d">2</text>
+
+    <!-- Alerts card -->
+    <rect x="758" y="472" width="414" height="160" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+    <text x="782" y="504" font-size="15" font-weight="700" fill="#1e293b">Alertas Automáticos</text>
+    <rect x="782" y="520" width="366" height="42" rx="8" fill="#fef3c7" stroke="#fcd34d"/>
+    <text x="796" y="545" font-size="12" font-weight="600" fill="#92400e">Portal Alpha concentra 57% das demandas ociosas.</text>
+    <rect x="782" y="572" width="366" height="42" rx="8" fill="#e0f2fe" stroke="#7dd3fc"/>
+    <text x="796" y="597" font-size="12" font-weight="600" fill="#075985">API Beta reduziu o Lead Time mediano em 1,4 dia.</text>
+  </g>
+</svg>

@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" width="1200" height="600" role="img" aria-label="Mockup do Relatório Detalhado de Issues com dados sintéticos">
+  <defs>
+    <filter id="sh3" x="-4%" y="-4%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="600" rx="16" fill="#f8fafc"/>
+
+  <!-- Header + Filters -->
+  <rect x="28" y="24" width="1144" height="110" rx="14" fill="#ffffff" stroke="#e2e8f0" filter="url(#sh3)"/>
+  <text x="52" y="54" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="18" font-weight="700" fill="#1e293b">Relatório Detalhado de Demandas</text>
+  <text x="52" y="74" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12" fill="#64748b">Histórico de movimentações, comentários e exportação estruturada em PDF (dados sintéticos)</text>
+
+  <!-- Filter Pills -->
+  <g font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12">
+    <rect x="52" y="88" width="190" height="32" rx="8" fill="#f1f5f9" stroke="#cbd5e1"/>
+    <text x="66" y="109" fill="#334155">Projeto: Portal Alpha</text>
+
+    <rect x="254" y="88" width="210" height="32" rx="8" fill="#f1f5f9" stroke="#cbd5e1"/>
+    <text x="268" y="109" fill="#334155">Contribuidor: Todos (6)</text>
+
+    <rect x="476" y="88" width="205" height="32" rx="8" fill="#f1f5f9" stroke="#cbd5e1"/>
+    <text x="490" y="109" fill="#334155">Etapa: Homologação</text>
+
+    <rect x="693" y="88" width="225" height="32" rx="8" fill="#f1f5f9" stroke="#cbd5e1"/>
+    <text x="707" y="109" fill="#334155">Janela: 01/08 a 31/08 (Mensal)</text>
+
+    <rect x="976" y="88" width="172" height="32" rx="8" fill="#8842b0"/>
+    <text x="1062" y="109" text-anchor="middle" font-weight="700" fill="#ffffff">Exportar PDF (DW)</text>
+  </g>
+
+  <!-- Issue Card 1 -->
+  <g filter="url(#sh3)" font-family="Segoe UI, Inter, Arial, sans-serif">
+    <rect x="28" y="156" width="1144" height="196" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+    <rect x="28" y="156" width="6" height="196" rx="3" fill="#8842b0"/>
+    <text x="54" y="188" font-size="15" font-weight="700" fill="#0f172a">#412 · Implementar cache TTL e leitura DW-first nos endpoints de resumo</text>
+    <rect x="860" y="169" width="118" height="26" rx="13" fill="#fef3c7" stroke="#fcd34d"/>
+    <text x="919" y="186" text-anchor="middle" font-size="11.5" font-weight="700" fill="#92400e">Homologação</text>
+    <rect x="988" y="169" width="158" height="26" rx="13" fill="#f3e8ff" stroke="#d8b4fe"/>
+    <text x="1067" y="186" text-anchor="middle" font-size="11.5" font-weight="600" fill="#7e22ce">Lead Time: 4,6 dias</text>
+    <text x="54" y="210" font-size="12" fill="#64748b">Responsável: Ana Silva (fictício) · 7 comentários · Última movimentação há 2 dias</text>
+
+    <!-- Timeline -->
+    <line x1="74" y1="256" x2="1090" y2="256" stroke="#cbd5e1" stroke-width="2"/>
+    <circle cx="96" cy="256" r="7" fill="#94a3b8"/>
+    <text x="96" y="280" text-anchor="middle" font-size="11.5" font-weight="600" fill="#334155">Backlog</text>
+    <text x="96" y="296" text-anchor="middle" font-size="10.5" fill="#64748b">04/08 · 1,1d</text>
+
+    <circle cx="420" cy="256" r="7" fill="#8842b0"/>
+    <text x="420" y="280" text-anchor="middle" font-size="11.5" font-weight="600" fill="#334155">Em Desenvolvimento</text>
+    <text x="420" y="296" text-anchor="middle" font-size="10.5" fill="#64748b">05/08 · 2,4d</text>
+
+    <circle cx="755" cy="256" r="7" fill="#0284c7"/>
+    <text x="755" y="280" text-anchor="middle" font-size="11.5" font-weight="600" fill="#334155">Code Review</text>
+    <text x="755" y="296" text-anchor="middle" font-size="10.5" fill="#64748b">07/08 · 0,6d</text>
+
+    <circle cx="1068" cy="256" r="7" fill="#f59e0b"/>
+    <text x="1068" y="280" text-anchor="middle" font-size="11.5" font-weight="600" fill="#92400e">Homologação</text>
+    <text x="1068" y="296" text-anchor="middle" font-size="10.5" fill="#64748b">08/08 · 0,5d</text>
+
+    <rect x="54" y="312" width="1092" height="28" rx="6" fill="#f8fafc" stroke="#e2e8f0"/>
+    <text x="68" y="330" font-size="11.5" fill="#475569">Último comentário: "Validação de consultas com índices compostos concluída em ambiente de homologação."</text>
+  </g>
+
+  <!-- Issue Card 2 -->
+  <g filter="url(#sh3)" font-family="Segoe UI, Inter, Arial, sans-serif">
+    <rect x="28" y="374" width="1144" height="196" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+    <rect x="28" y="374" width="6" height="196" rx="3" fill="#16a34a"/>
+    <text x="54" y="406" font-size="15" font-weight="700" fill="#0f172a">#429 · Otimizar geração de gráficos estáticos no relatório executivo PDF</text>
+    <rect x="860" y="387" width="118" height="26" rx="13" fill="#dcfce7" stroke="#86efac"/>
+    <text x="919" y="404" text-anchor="middle" font-size="11.5" font-weight="700" fill="#166534">Concluída</text>
+    <rect x="988" y="387" width="158" height="26" rx="13" fill="#e0f2fe" stroke="#7dd3fc"/>
+    <text x="1067" y="404" text-anchor="middle" font-size="11.5" font-weight="600" fill="#0369a1">Lead Time: 3,2 dias</text>
+    <text x="54" y="428" font-size="12" fill="#64748b">Responsável: Carlos Mendes (fictício) · 4 comentários · Concluída em 19/08</text>
+
+    <!-- Timeline -->
+    <line x1="74" y1="474" x2="1090" y2="474" stroke="#cbd5e1" stroke-width="2"/>
+    <circle cx="96" cy="474" r="7" fill="#94a3b8"/>
+    <text x="96" y="498" text-anchor="middle" font-size="11.5" font-weight="600" fill="#334155">Backlog</text>
+    <text x="96" y="514" text-anchor="middle" font-size="10.5" fill="#64748b">16/08 · 0,5d</text>
+
+    <circle cx="420" cy="474" r="7" fill="#8842b0"/>
+    <text x="420" y="498" text-anchor="middle" font-size="11.5" font-weight="600" fill="#334155">Em Desenvolvimento</text>
+    <text x="420" y="514" text-anchor="middle" font-size="10.5" fill="#64748b">16/08 · 1,8d</text>
+
+    <circle cx="755" cy="474" r="7" fill="#f59e0b"/>
+    <text x="755" y="498" text-anchor="middle" font-size="11.5" font-weight="600" fill="#334155">Homologação</text>
+    <text x="755" y="514" text-anchor="middle" font-size="10.5" fill="#64748b">18/08 · 0,9d</text>
+
+    <circle cx="1068" cy="474" r="7" fill="#16a34a"/>
+    <text x="1068" y="498" text-anchor="middle" font-size="11.5" font-weight="600" fill="#166534">Concluída</text>
+    <text x="1068" y="514" text-anchor="middle" font-size="10.5" fill="#64748b">19/08</text>
+
+    <rect x="54" y="530" width="1092" height="28" rx="6" fill="#f8fafc" stroke="#e2e8f0"/>
+    <text x="68" y="548" font-size="11.5" fill="#475569">Último comentário: "Instrumentação de tempo por etapa aplicada e modal de progresso integrado na SPA."</text>
+  </g>
+</svg>

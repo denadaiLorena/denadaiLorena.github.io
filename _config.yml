@@ -62,6 +62,7 @@ collections:
       - ecommerce-ai-dashboard.md
       - painel-covid-es.md
       - analise-criminalidade-llm.md
+      - gitlab-engineering-analytics.md
       
 
 sass:
